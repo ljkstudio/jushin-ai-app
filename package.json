@@ -1,0 +1,24 @@
+{
+  "name": "jusin-facade-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "기존 건물 사진에 주신기업 외장재를 AI로 입혀 미리보기하는 웹앱",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@fal-ai/client": "^1.6.0",
+    "next": "^15.5.20",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}
